@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>studiobyazim — Web &amp; App Development and Business Automation</title>
-  <meta name="description" content="Azim Mushtaq Bhat is an independent developer in Kashmir, India. Explore live websites, custom apps and practical automation for everyday business tasks.">
+  <meta name="description" content="Azim Mushtaq Bhat is an independent developer in Kashmir, India. Explore website case studies, shop a demo store or try chat and workflow automation.">
   <meta name="theme-color" content="#faf9f6">
   <link rel="canonical" href="https://azzii990.github.io/studiobyazim/">
   <meta property="og:url" content="https://azzii990.github.io/studiobyazim/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="studiobyazim">
   <meta property="og:title" content="studiobyazim — Azim Mushtaq Bhat">
-  <meta property="og:description" content="Websites, apps and automation for the way your business works. Explore selected work and discuss a project with Azim.">
+  <meta property="og:description" content="Try four interactive demos and explore website case studies, custom apps and business automation with Azim Mushtaq Bhat.">
   <meta property="og:image" content="https://azzii990.github.io/studiobyazim/social.jpg?v=sa">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -20,11 +20,13 @@
   <meta name="twitter:image" content="https://azzii990.github.io/studiobyazim/social.jpg?v=sa">
   <link rel="icon" href="sa-48.png" type="image/png" sizes="48x48">
   <link rel="apple-touch-icon" href="icon.png?v=sa" sizes="180x180">
-  <link rel="stylesheet" href="styles.css?v=sa">
+  <link rel="preload" href="geist.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=4">
   <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"Person","name":"Azim Mushtaq Bhat","alternateName":"studiobyazim","jobTitle":"Independent web and app developer","email":"bhtazim2018@gmail.com","knowsAbout":["Web development","Mobile apps","Business automation","AI chatbots","WhatsApp automation"]}
   </script>
-  <script src="studio.js" defer></script>
+  <script src="navigation.js" defer></script>
+  <script src="studio.js?v=4" defer></script>
 </head>
 <body id="top">
   <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
@@ -49,7 +51,7 @@
         <a href="#process">Process</a>
         <a href="#faq">FAQ</a>
       </nav>
-      <a class="button dark header-contact" href="https://docs.google.com/forms/d/e/1FAIpQLSddtjEMntOagnRv5XqvFcSb7Gaqc5N7FuOVPC3pACZH-QASpg/viewform" target="_blank" rel="noopener noreferrer">Let’s talk <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
+      <a class="button dark header-contact" href="https://docs.google.com/forms/d/e/1FAIpQLSddtjEMntOagnRv5XqvFcSb7Gaqc5N7FuOVPC3pACZH-QASpg/viewform" target="_blank" rel="noopener noreferrer">Let’s talk<span class="vh"> (opens in a new tab)</span> <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
       <button class="menu" aria-expanded="false" aria-controls="navigation" aria-label="Open navigation" hidden><span></span><span></span></button>
     </div>
   </header>
@@ -61,7 +63,7 @@
         <h1 id="headline">I build digital systems<br> that make businesses<br> <em>easier to run.</em></h1>
         <p>I’m <strong>Azim Mushtaq Bhat</strong>, an independent developer building websites, apps and automations for businesses.</p>
         <div class="actions">
-          <a class="button orange" href="https://docs.google.com/forms/d/e/1FAIpQLSddtjEMntOagnRv5XqvFcSb7Gaqc5N7FuOVPC3pACZH-QASpg/viewform" target="_blank" rel="noopener noreferrer">Start a project <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
+          <a class="button orange" href="https://docs.google.com/forms/d/e/1FAIpQLSddtjEMntOagnRv5XqvFcSb7Gaqc5N7FuOVPC3pACZH-QASpg/viewform" target="_blank" rel="noopener noreferrer">Start a project<span class="vh"> (opens in a new tab)</span> <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
           <a class="text-link" href="#work">View work <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
         </div>
       </div>
@@ -69,7 +71,7 @@
         <div class="drawing">
           <div class="art-grid" aria-hidden="true"></div>
           <i class="registration northwest"></i><i class="registration northeast"></i><i class="registration southwest"></i><i class="registration southeast"></i>
-          <div class="stack"><img src="stack.webp" alt="" width="1254" height="1254" fetchpriority="high"></div>
+          <div class="stack"><img src="stack.webp" srcset="stack-small.webp 682w, stack.webp 1254w" sizes="(max-width: 760px) min(70vw, 340px), min(35vw, 480px)" alt="" width="1254" height="1254" fetchpriority="high"></div>
           <a class="callout web" href="#websites">
             <span>Websites</span>
             <svg viewBox="0 0 86 42" aria-hidden="true"><path d="M0 1h45l40 40"/><circle cx="85" cy="41" r="4"/></svg>
@@ -113,34 +115,36 @@
         </div>
         <div class="projects">
           <article class="project">
-            <a class="art library" href="https://al-noor-app-and-website.web.app/" data-open="library-case" aria-label="Explore Al Noor Library case study" tabindex="-1">
+            <a class="art library" href="work/al-noor-library/" aria-label="Explore Al Noor Library case study" tabindex="-1">
               <div class="window"><div class="chrome"><i></i><i></i><i></i></div>
-                <img src="al-noor.webp" width="1380" height="740" alt="Al Noor Library homepage with registration and plan links">
+                <img src="al-noor.webp" loading="lazy" width="1380" height="740" alt="Al Noor Library homepage with registration and plan links">
               </div>
             </a>
             <div class="project-body">
               <div class="meta mono"><span>Education</span>Website + app</div>
-              <h3><a data-open="library-case" href="https://al-noor-app-and-website.web.app/">Al Noor Library <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a></h3>
+              <h3><a href="work/al-noor-library/">Al Noor Library <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a></h3>
               <p>Students can compare plans and register online. A companion app in development brings seats and memberships into one view.</p>
               <div class="project-links">
-                <button class="underlined" data-open="library-case" hidden>Case study</button>
-                <a href="https://al-noor-app-and-website.web.app/" target="_blank" rel="noopener noreferrer">Live website <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
+                <a class="underlined" href="work/al-noor-library/">Case study<span class="vh"> for Al Noor Library</span></a>
+                <button data-open="library-case" hidden>Quick view<span class="vh"> of Al Noor Library</span></button>
+                <a href="https://al-noor-app-and-website.web.app/" target="_blank" rel="noopener noreferrer">Live website<span class="vh"> for Al Noor Library (opens in a new tab)</span> <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
               </div>
             </div>
           </article>
           <article class="project">
-            <a class="art hospital" href="https://khanday-hospital.web.app/" data-open="hospital-case" aria-label="Explore Khanday Hospital case study" tabindex="-1">
+            <a class="art hospital" href="work/khanday-hospital/" aria-label="Explore Khanday Hospital case study" tabindex="-1">
               <div class="window"><div class="chrome"><i></i><i></i><i></i></div>
-                <img src="khanday.webp" width="1380" height="502" alt="Khanday Hospital homepage with links to departments, doctors and appointments">
+                <img src="khanday.webp" loading="lazy" width="1380" height="502" alt="Khanday Hospital homepage with links to departments, doctors and appointments">
               </div>
             </a>
             <div class="project-body">
               <div class="meta mono"><span>Healthcare</span>Business website</div>
-              <h3><a data-open="hospital-case" href="https://khanday-hospital.web.app/">Khanday Hospital <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a></h3>
+              <h3><a href="work/khanday-hospital/">Khanday Hospital <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a></h3>
               <p>Patients can browse services, find a doctor and contact the hospital about an appointment from their phones.</p>
               <div class="project-links">
-                <button class="underlined" data-open="hospital-case" hidden>Case study</button>
-                <a href="https://khanday-hospital.web.app/" target="_blank" rel="noopener noreferrer">Live website <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
+                <a class="underlined" href="work/khanday-hospital/">Case study<span class="vh"> for Khanday Hospital</span></a>
+                <button data-open="hospital-case" hidden>Quick view<span class="vh"> of Khanday Hospital</span></button>
+                <a href="https://khanday-hospital.web.app/" target="_blank" rel="noopener noreferrer">Live website<span class="vh"> for Khanday Hospital (opens in a new tab)</span> <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
               </div>
             </div>
           </article>
@@ -171,24 +175,28 @@
         <div class="heading">
           <div class="label mono">Services</div>
           <h2 id="services-title">What I build</h2>
-          <p>Start with a task your customers or team need to finish. I’ll help you choose the simplest way to get it done.</p>
+          <p>Choose the task you want to make easier. If several services fit, choose “Not sure yet / multiple services” on the form and tell me where you’re stuck.</p>
+          <a class="text-link service-start" href="https://docs.google.com/forms/d/e/1FAIpQLSddtjEMntOagnRv5XqvFcSb7Gaqc5N7FuOVPC3pACZH-QASpg/viewform" target="_blank" rel="noopener noreferrer">Discuss a project <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg><span class="vh"> (opens in a new tab)</span></a>
         </div>
-        <div class="rows offerings">
-          <details id="websites" open>
-            <summary><svg class="icon" aria-hidden="true"><use href="#globe"/></svg>Landing pages &amp; websites</summary>
-            <p>Give a campaign one clear next step with a landing page, or build a complete site with service pages, galleries and a path to an enquiry or registration.</p>
-            <a href="https://docs.google.com/forms/d/e/1FAIpQLSddtjEMntOagnRv5XqvFcSb7Gaqc5N7FuOVPC3pACZH-QASpg/viewform" target="_blank" rel="noopener noreferrer">Discuss a website <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
-          </details>
-          <details id="apps">
-            <summary><svg class="icon" aria-hidden="true"><use href="#phone"/></svg>Custom web &amp; mobile apps</summary>
-            <p>Replace a spreadsheet or a string of calls with a shared view of work. A membership app, for example, can show open seats, assign a member and keep their plan alongside the booking.</p>
-            <a href="https://docs.google.com/forms/d/e/1FAIpQLSddtjEMntOagnRv5XqvFcSb7Gaqc5N7FuOVPC3pACZH-QASpg/viewform" target="_blank" rel="noopener noreferrer">Discuss an app <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
-          </details>
-          <details id="automation">
-            <summary><svg class="icon" aria-hidden="true"><use href="#flow"/></svg>AI chatbots &amp; WhatsApp automation</summary>
-            <p>For a service business, a chatbot could answer routine questions from your approved material, ask what the customer needs and pass the conversation to a person for a quote. We’ll agree on what needs human review before connecting your tools.</p>
-            <a href="https://docs.google.com/forms/d/e/1FAIpQLSddtjEMntOagnRv5XqvFcSb7Gaqc5N7FuOVPC3pACZH-QASpg/viewform" target="_blank" rel="noopener noreferrer">Discuss automation <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
-          </details>
+        <div class="offerings">
+          <a class="service-row" href="services/websites/" id="websites">
+            <div><h3>Websites &amp; landing pages</h3><p>Give visitors a clear route to a booking, registration or enquiry.</p></div><svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg>
+          </a>
+          <a class="service-row" href="services/ecommerce/" id="ecommerce">
+            <div><h3>E-commerce websites</h3><p>Connect product choices, delivery and checkout.</p></div><svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg>
+          </a>
+          <a class="service-row" href="services/apps/" id="apps">
+            <div><h3>Custom web &amp; mobile apps</h3><p>Manage seats, bookings or assignments in one place.</p></div><svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg>
+          </a>
+          <a class="service-row" href="services/chatbot/" id="chatbot">
+            <div><h3>Website AI chatbots</h3><p>Answer common questions and pass exceptions to a person.</p></div><svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg>
+          </a>
+          <a class="service-row" href="services/whatsapp/" id="whatsapp">
+            <div><h3>WhatsApp automation</h3><p>Qualify an enquiry and route it to the right team.</p></div><svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg>
+          </a>
+          <a class="service-row" href="services/automation/" id="automation">
+            <div><h3>Workflow automation</h3><p>Move work between tools and flag what needs review.</p></div><svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg>
+          </a>
         </div>
       </div>
     </section>
@@ -240,13 +248,21 @@
       <div class="wrap section-pad">
         <div class="label mono">Get in touch</div>
         <h2 id="contact-title">What would you like to <em>build?</em></h2>
-        <p>Tell me about your business and the task you’d like to make easier. Use the project enquiry form (opens in a new tab), or email me instead.</p>
+        <p>Tell me what you’d like to improve. I’ll review your brief and suggest next steps. Your budget and timeline are optional.</p>
         <div class="actions">
-          <a class="button orange" href="https://docs.google.com/forms/d/e/1FAIpQLSddtjEMntOagnRv5XqvFcSb7Gaqc5N7FuOVPC3pACZH-QASpg/viewform" target="_blank" rel="noopener noreferrer">Request a consultation <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
-          <a class="underlined" href="mailto:bhtazim2018@gmail.com" data-contact="Project consultation">Email instead: bhtazim2018@gmail.com</a>
+          <a class="button orange" href="https://docs.google.com/forms/d/e/1FAIpQLSddtjEMntOagnRv5XqvFcSb7Gaqc5N7FuOVPC3pACZH-QASpg/viewform" target="_blank" rel="noopener noreferrer">Start an enquiry<span class="vh"> (opens Google Forms in a new tab)</span> <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
+          <a class="underlined" href="mailto:bhtazim2018@gmail.com" data-contact="Project consultation">Email instead · bhtazim2018@gmail.com</a>
         </div>
+        <small>Google Forms opens in a new tab.</small>
       </div>
     </section>
+    <div class="wrap privacy-note" id="privacy">
+      <details>
+        <summary>Privacy &amp; demo data</summary>
+        <p>Visitor analytics are off. This site sets no tracking cookies. GitHub Pages hosts these pages and may log requests for security. The demos use sample data and run in your browser. Please keep private records out of them.</p>
+        <p>Project enquiries open Google Forms. I use the details you submit to respond to your request. The email option prepares a local draft for you to review. Please leave out passwords, payment details and sensitive records.</p>
+      </details>
+    </div>
   </main>
   <footer class="section-rule">
     <div class="wrap bar">
@@ -261,7 +277,7 @@
       <button class="close" aria-label="Close case study" autofocus><svg class="icon" aria-hidden="true"><use href="#cross"/></svg></button>
       <div class="label mono">Education · Case study</div>
       <h2 id="library-title">Al Noor Library</h2>
-      <img class="capture" src="al-noor.webp" width="1380" height="740" alt="Public website preview showing the registration and plan options">
+      <img class="capture" src="al-noor.webp" loading="lazy" width="1380" height="740" alt="Public website preview showing the registration and plan options">
       <h3>The task</h3>
       <p>Students need to compare membership plans before registering. Staff need a separate way to keep track of which seats are assigned.</p>
       <h3>Public website</h3>
@@ -276,7 +292,7 @@
       <button class="close" aria-label="Close case study" autofocus><svg class="icon" aria-hidden="true"><use href="#cross"/></svg></button>
       <div class="label mono">Healthcare · Case study</div>
       <h2 id="hospital-title">Khanday Hospital</h2>
-      <img class="capture" src="khanday.webp" width="1380" height="502" alt="Public website preview showing the hospital’s navigation and appointment contact">
+      <img class="capture" src="khanday.webp" loading="lazy" width="1380" height="502" alt="Public website preview showing the hospital’s navigation and appointment contact">
       <h3>The task</h3>
       <p>Someone looking for care on a phone needs to find a relevant service, see who provides it and know where to ask for an appointment.</p>
       <h3>Website design</h3>

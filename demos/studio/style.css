@@ -8,7 +8,8 @@ header nav a:hover{text-decoration:underline}
 .book,.ask{padding:12px 18px;background:var(--ink);color:white;border:0}
 .mast{padding-top:clamp(36px,4vw,70px)}
 .mast .row{align-items:flex-end;gap:30px;margin-bottom:38px}
-h1{font:700 clamp(82px,9.5vw,185px)/.85 BC,Arial,sans-serif;text-transform:uppercase;letter-spacing:-.03em}
+@font-face{font-family:CompactFallback;src:local("Arial Bold"),local("Liberation Sans Bold");font-weight:700;size-adjust:64%}
+h1{font:700 clamp(82px,9.5vw,185px)/.85 BC,CompactFallback,Arial,sans-serif;text-transform:uppercase;letter-spacing:-.03em}
 .mast .row>div{max-width:400px;display:grid;gap:15px;justify-items:start}
 .mast .row p:nth-child(2){font-size:19px}
 .micro{letter-spacing:.06em}

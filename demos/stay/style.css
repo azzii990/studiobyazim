@@ -1,6 +1,6 @@
 :root{--ink:#23362d;--paper:#f7f5ed}
 .vista{position:relative;color:white;min-height:clamp(560px,75svh,960px);display:grid;align-content:space-between;isolation:isolate;background:#232b24}
-.vista>img,.vista:before{position:absolute;inset:0;height:100%;z-index:-2}
+.vista>picture,.vista>picture img,.vista:before{position:absolute;inset:0;height:100%;z-index:-2}
 .vista:before{content:"";z-index:-1;background:linear-gradient(180deg,#101b2899,transparent 28%),linear-gradient(75deg,#081612ba,transparent 75%)}
 header{padding-block:22px;border-bottom:1px solid #ffffff61}
 header a{text-decoration:none}
@@ -40,7 +40,7 @@ dialog img{height:150px}
 @media(max-width:1050px){#plan{grid-template-columns:1fr 1fr;gap:12px}#plan button{grid-column:1/-1;display:flex;margin:0;gap:14px}#plan label{border:0;border-bottom:1px solid #dcdad4}header nav{gap:14px}}
 @media(max-width:760px){
 header nav{display:none}.name{font-size:23px}.name span{font-size:10px}.outline{padding:8px 16px;font-size:14px}
-.vista{min-height:clamp(570px,74svh,780px)}.vista>img{object-position:68% 50%}
+.vista{min-height:clamp(570px,74svh,780px)}.vista>picture img{object-position:68% 50%}
 .vista:before{background:linear-gradient(#04111bb8,transparent 26%,#03130c28 34%,#08120f99 55%,#08120fe8)}
 .headline{padding-bottom:62px}.headline .micro{letter-spacing:.09em;font-size:11px}.headline p:last-child{font-size:16px}
 h1{font-size:clamp(65px,18vw,100px);margin:16px 0}
@@ -52,3 +52,5 @@ h1{font-size:clamp(65px,18vw,100px);margin:16px 0}
 #visit{gap:12px;padding-bottom:60px}
 }
 @media(max-width:370px){#plan{grid-template-columns:1fr}}
+/* Reserve room and activity photos before lazy loading. */
+.stay .pairs img { aspect-ratio:760 / 504; }

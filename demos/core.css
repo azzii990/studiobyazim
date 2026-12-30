@@ -43,3 +43,8 @@ details p{padding-bottom:18px}
  dialog[open]{animation:intro .22s ease-out}
  @keyframes intro{from{opacity:0;transform:translateY(7px)}}
 }
+
+/* Keep short labels and the tablet search icon easy to reach. */
+.shop #find,.stay #close,.concierge #rulesTab,.studio header nav a { min-width:44px; }
+/* Native date subfields can take focus without matching :focus-visible. */
+.stay #arrival:focus-within { outline:3px solid #2261dd; outline-offset:2px; box-shadow:0 0 0 5px #fff; }

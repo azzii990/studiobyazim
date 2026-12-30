@@ -8,7 +8,7 @@ function preview(a){
  by('brand').textContent=a.querySelector('small').textContent
  by('enter').href=a.href;by('enter').textContent=action
  const img=by('hero')
- img.src='assets/'+src+'.webp';img.alt=by('brand').textContent
+ img.removeAttribute('srcset');img.src='assets/'+src+'.webp';img.alt=by('brand').textContent
  img.classList.remove('reveal');void img.offsetWidth;img.classList.add('reveal')
 }
 items.forEach(a=>{a.onfocus=()=>preview(a);a.onpointerenter=e=>{if(e.pointerType==='mouse')preview(a)}})
